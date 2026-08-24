@@ -1,0 +1,231 @@
+:root {
+    /* Precise Atmospheric Sky Blueprint */
+    --sky-gradient-top: #0099ff;
+    --sky-gradient-mid: #8fc2e9;
+    --sky-gradient-bottom: #eaf5fe;
+    
+    /* Layout Surface Token System */
+    --shell-bg: rgba(255, 255, 255, 0.45);
+    --card-bg-rest: rgba(255, 255, 255, 0.82);
+    --card-bg-hover: #ffffff;
+    
+    /* Strict Micro-Contrast Typographic Palette */
+    --color-primary: #0a65c0;
+    --color-primary-dark: #053f7a;
+    --color-text-main: #071826;
+    --color-text-muted: #435b71;
+    
+    /* Engineering Structural Borders */
+    --border-shell: rgba(255, 255, 255, 0.6);
+    --border-card: rgba(10, 101, 192, 0.08);
+    --border-card-hover: rgba(10, 101, 192, 0.16);
+    
+    /* Production-Grade Elevation Shadows */
+    --shadow-rest: 0 4px 14px rgba(7, 24, 38, 0.03);
+    --shadow-panel: 0 16px 44px rgba(7, 24, 38, 0.07);
+    --shadow-hover: 0 16px 36px rgba(7, 24, 38, 0.1);
+    
+    /* Industry-Standard Smooth System Curve */
+    --motion-fluid: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --motion-duration: 450ms;
+}
+
+/* Base Global Environment Reset */
+html, body, [data-testid="stAppViewContainer"] {
+    background: linear-gradient(180deg, var(--sky-gradient-top) 0%, var(--sky-gradient-mid) 45%, var(--sky-gradient-bottom) 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--color-text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Symmetrical Document Column Container */
+.block-container {
+    padding-top: 3.5rem !important;
+    padding-bottom: 3.5rem !important;
+    max-width: 820px !important;
+}
+
+/* Layout Structural Flatting */
+div[data-testid="stVerticalBlock"] > div {
+    background: transparent !important;
+}
+
+/* System Initialization Animation Sequences */
+@keyframes interfaceFadeInUp {
+    0% { opacity: 0; transform: translateY(16px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes contentStaggerIn {
+    0% { opacity: 0; transform: translateY(8px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Main Application Shell Structure */
+/*.weather-shell {
+    background: var(--shell-bg);
+    border: 1px solid var(--border-shell);
+    border-radius: 20px;
+    box-shadow: var(--shadow-panel);
+    padding: 2.5rem;
+    backdrop-filter: blur(24px);
+    animation: interfaceFadeInUp var(--motion-duration) var(--motion-fluid) forwards;
+}
+*/
+/* Typography & Layout Branding */
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 5rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--color-primary-dark);
+    margin: 0 0 2rem 0;
+    line-height: 1.9;
+}
+
+/* Technical Weather Hero Banner Dashboard */
+.header-panel {
+    background: linear-gradient(135deg, #197be2 0%, #054a96 100%);
+    border-radius: 14px;
+    padding: 2.25rem;
+    color: #ffffff;
+    box-shadow: var(--shadow-rest);
+    margin-bottom: 2rem;
+    transition: transform var(--motion-duration) var(--motion-fluid), box-shadow var(--motion-duration) var(--motion-fluid);
+    animation: contentStaggerIn var(--motion-duration) var(--motion-fluid) 80ms backwards;
+}
+
+.header-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-panel);
+}
+
+.header-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.header-temp {
+    font-size: 4.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin: 0.25rem 0;
+}
+
+.header-sub {
+    font-size: 1rem;
+    font-weight: 400;   
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.4;
+}
+
+/* Secondary Metric Block Elements */
+.meta-card {
+    background: var(--sky-gradient-mid);
+    border: 1px solid var(--border-card);
+    border-radius: 12px;
+    padding: 1.25rem;
+    height: 100%;
+    box-shadow: var(--shadow-rest);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background var(--motion-duration) var(--motion-fluid), border-color var(--motion-duration) var(--motion-fluid), transform var(--motion-duration) var(--motion-fluid), box-shadow var(--motion-duration) var(--motion-fluid);
+    animation: contentStaggerIn var(--motion-duration) var(--motion-fluid) 150ms backwards;
+}
+
+.meta-card:hover {
+    background: var(--card-bg-hover);
+    border-color: var(--border-card-hover);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.meta-card:active {
+    transform: scale(0.99) translateY(-1px);
+}
+
+.meta-title {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-bottom: 0.75rem;
+    line-height: 1;
+}
+
+.meta-text {
+    font-size: 1.65rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--color-text-main);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.meta-note {
+    margin-top: 0.5rem;
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+/* Native Streamlit Analytics Layout Alignment */
+div[data-testid="stMetric"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: 20vh;
+    background: var(--sky-gradient-top) !important;
+    border: 1px solid var(--border-card) !important;
+    border-radius: 12px !important;
+    padding: 1.25rem !important;
+    box-shadow: var(--shadow-rest) !important;
+    transition: background var(--motion-duration) var(--motion-fluid), border-color var(--motion-duration) var(--motion-fluid), transform var(--motion-duration) var(--motion-fluid), box-shadow var(--motion-duration) var(--motion-fluid) !important;
+    animation: contentStaggerIn var(--motion-duration) var(--motion-fluid) 150ms backwards;
+}
+
+div[data-testid="stMetric"]:hover {
+    background: var(--color-primary) !important;
+    color: var(--color-text-main) !important;
+    border-color: var(--border-card-hover) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: var(--shadow-hover) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.92rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+    text-transform: uppercase !important;
+    color: var(card-bg-rest) !important;
+    line-height: 1 !important;
+}
+
+[data-testid="stMetricValue"] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.90rem !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.01em !important;
+    color: var(card-bg-rest) !important;
+    line-height: 1.2 !important;
+}
+
+
+
